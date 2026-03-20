@@ -1,0 +1,2 @@
+# as_h2zKanaCB
+クリップボードの半角カタカナを全角カタカナに変換する AppleScript
